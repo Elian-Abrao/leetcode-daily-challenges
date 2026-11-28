@@ -8,7 +8,7 @@
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 871
+Total de questoes resolvidas: 872
 
 ### Easy
 
@@ -2850,6 +2850,11 @@ Total de questoes resolvidas: 871
   - Resolvido em: 20:09 - 20/02/26
 
 ### Hard
+
+- [#1057 Numbers With Repeated Digits](https://leetcode.com/problems/numbers-with-repeated-digits/)
+  - Question ID: 1057
+  - Arquivo: `problems/hard/1012_numbers-with-repeated-digits.py`
+  - Resolvido em: 22:31 - 28/11/26
 
 - [#1286 Constrained Subsequence Sum](https://leetcode.com/problems/constrained-subsequence-sum/)
   - Question ID: 1286
