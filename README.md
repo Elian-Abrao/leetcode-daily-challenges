@@ -8,7 +8,7 @@
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 873
+Total de questoes resolvidas: 874
 
 ### Easy
 
@@ -908,6 +908,11 @@ Total de questoes resolvidas: 873
   - Resolvido em: 14:36 - 19/02/26
 
 ### Medium
+
+- [#831 Largest Sum of Averages](https://leetcode.com/problems/largest-sum-of-averages/)
+  - Question ID: 831
+  - Arquivo: `problems/medium/813_largest-sum-of-averages.py`
+  - Resolvido em: 13:30 - 29/11/26
 
 - [#999 Regions Cut By Slashes](https://leetcode.com/problems/regions-cut-by-slashes/)
   - Question ID: 999
