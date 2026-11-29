@@ -8,7 +8,7 @@
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 877
+Total de questoes resolvidas: 878
 
 ### Easy
 
@@ -2865,6 +2865,11 @@ Total de questoes resolvidas: 877
   - Resolvido em: 20:09 - 20/02/26
 
 ### Hard
+
+- [#938 Numbers At Most N Given Digit Set](https://leetcode.com/problems/numbers-at-most-n-given-digit-set/)
+  - Question ID: 938
+  - Arquivo: `problems/hard/902_numbers-at-most-n-given-digit-set.py`
+  - Resolvido em: 21:05 - 29/11/26
 
 - [#2257 Earliest Possible Day of Full Bloom](https://leetcode.com/problems/earliest-possible-day-of-full-bloom/)
   - Question ID: 2257
