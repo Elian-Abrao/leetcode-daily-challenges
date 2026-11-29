@@ -8,9 +8,14 @@
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 872
+Total de questoes resolvidas: 873
 
 ### Easy
+
+- [#812 Rotate String](https://leetcode.com/problems/rotate-string/)
+  - Question ID: 812
+  - Arquivo: `problems/easy/796_rotate-string.py`
+  - Resolvido em: 12:00 - 29/11/26
 
 - [#979 DI String Match](https://leetcode.com/problems/di-string-match/)
   - Question ID: 979
