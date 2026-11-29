@@ -8,7 +8,7 @@
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 876
+Total de questoes resolvidas: 877
 
 ### Easy
 
@@ -2865,6 +2865,11 @@ Total de questoes resolvidas: 876
   - Resolvido em: 20:09 - 20/02/26
 
 ### Hard
+
+- [#2257 Earliest Possible Day of Full Bloom](https://leetcode.com/problems/earliest-possible-day-of-full-bloom/)
+  - Question ID: 2257
+  - Arquivo: `problems/hard/2136_earliest-possible-day-of-full-bloom.py`
+  - Resolvido em: 19:30 - 29/11/26
 
 - [#821 Bricks Falling When Hit](https://leetcode.com/problems/bricks-falling-when-hit/)
   - Question ID: 821
