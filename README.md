@@ -8,7 +8,7 @@
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 875
+Total de questoes resolvidas: 876
 
 ### Easy
 
@@ -2865,6 +2865,11 @@ Total de questoes resolvidas: 875
   - Resolvido em: 20:09 - 20/02/26
 
 ### Hard
+
+- [#821 Bricks Falling When Hit](https://leetcode.com/problems/bricks-falling-when-hit/)
+  - Question ID: 821
+  - Arquivo: `problems/hard/803_bricks-falling-when-hit.py`
+  - Resolvido em: 18:24 - 29/11/26
 
 - [#1057 Numbers With Repeated Digits](https://leetcode.com/problems/numbers-with-repeated-digits/)
   - Question ID: 1057
