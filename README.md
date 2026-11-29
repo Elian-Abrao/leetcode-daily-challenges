@@ -8,7 +8,7 @@
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 874
+Total de questoes resolvidas: 875
 
 ### Easy
 
@@ -908,6 +908,11 @@ Total de questoes resolvidas: 874
   - Resolvido em: 14:36 - 19/02/26
 
 ### Medium
+
+- [#943 Sum of Subarray Minimums](https://leetcode.com/problems/sum-of-subarray-minimums/)
+  - Question ID: 943
+  - Arquivo: `problems/medium/907_sum-of-subarray-minimums.py`
+  - Resolvido em: 16:27 - 29/11/26
 
 - [#831 Largest Sum of Averages](https://leetcode.com/problems/largest-sum-of-averages/)
   - Question ID: 831
