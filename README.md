@@ -8,9 +8,14 @@
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 878
+Total de questoes resolvidas: 879
 
 ### Easy
+
+- [#944 Smallest Range I](https://leetcode.com/problems/smallest-range-i/)
+  - Question ID: 944
+  - Arquivo: `problems/easy/908_smallest-range-i.py`
+  - Resolvido em: 13:30 - 30/11/26
 
 - [#812 Rotate String](https://leetcode.com/problems/rotate-string/)
   - Question ID: 812
