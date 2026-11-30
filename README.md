@@ -8,7 +8,7 @@
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 880
+Total de questoes resolvidas: 881
 
 ### Easy
 
@@ -918,6 +918,11 @@ Total de questoes resolvidas: 880
   - Resolvido em: 14:36 - 19/02/26
 
 ### Medium
+
+- [#842 Card Flipping Game](https://leetcode.com/problems/card-flipping-game/)
+  - Question ID: 842
+  - Arquivo: `problems/medium/822_card-flipping-game.py`
+  - Resolvido em: 17:22 - 30/11/26
 
 - [#943 Sum of Subarray Minimums](https://leetcode.com/problems/sum-of-subarray-minimums/)
   - Question ID: 943
