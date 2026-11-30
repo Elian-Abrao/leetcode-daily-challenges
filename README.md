@@ -8,9 +8,14 @@
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 879
+Total de questoes resolvidas: 880
 
 ### Easy
+
+- [#941 Sort Array By Parity](https://leetcode.com/problems/sort-array-by-parity/)
+  - Question ID: 941
+  - Arquivo: `problems/easy/905_sort-array-by-parity.py`
+  - Resolvido em: 15:30 - 30/11/26
 
 - [#944 Smallest Range I](https://leetcode.com/problems/smallest-range-i/)
   - Question ID: 944
