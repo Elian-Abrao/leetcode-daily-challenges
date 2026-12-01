@@ -8,7 +8,7 @@
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 883
+Total de questoes resolvidas: 884
 
 ### Easy
 
@@ -918,6 +918,11 @@ Total de questoes resolvidas: 883
   - Resolvido em: 14:36 - 19/02/26
 
 ### Medium
+
+- [#1014 K Closest Points to Origin](https://leetcode.com/problems/k-closest-points-to-origin/)
+  - Question ID: 1014
+  - Arquivo: `problems/medium/973_k-closest-points-to-origin.py`
+  - Resolvido em: 21:00 - 01/12/26
 
 - [#1009 Pancake Sorting](https://leetcode.com/problems/pancake-sorting/)
   - Question ID: 1009
