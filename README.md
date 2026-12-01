@@ -8,7 +8,7 @@
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 882
+Total de questoes resolvidas: 883
 
 ### Easy
 
@@ -918,6 +918,11 @@ Total de questoes resolvidas: 882
   - Resolvido em: 14:36 - 19/02/26
 
 ### Medium
+
+- [#1009 Pancake Sorting](https://leetcode.com/problems/pancake-sorting/)
+  - Question ID: 1009
+  - Arquivo: `problems/medium/969_pancake-sorting.py`
+  - Resolvido em: 16:39 - 01/12/26
 
 - [#842 Card Flipping Game](https://leetcode.com/problems/card-flipping-game/)
   - Question ID: 842
