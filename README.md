@@ -8,7 +8,7 @@
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 881
+Total de questoes resolvidas: 882
 
 ### Easy
 
@@ -2880,6 +2880,11 @@ Total de questoes resolvidas: 881
   - Resolvido em: 20:09 - 20/02/26
 
 ### Hard
+
+- [#977 Distinct Subsequences II](https://leetcode.com/problems/distinct-subsequences-ii/)
+  - Question ID: 977
+  - Arquivo: `problems/hard/940_distinct-subsequences-ii.py`
+  - Resolvido em: 14:01 - 01/12/26
 
 - [#938 Numbers At Most N Given Digit Set](https://leetcode.com/problems/numbers-at-most-n-given-digit-set/)
   - Question ID: 938
