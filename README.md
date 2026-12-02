@@ -8,7 +8,7 @@
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 886
+Total de questoes resolvidas: 887
 
 ### Easy
 
@@ -918,6 +918,11 @@ Total de questoes resolvidas: 886
   - Resolvido em: 14:36 - 19/02/26
 
 ### Medium
+
+- [#1007 Numbers With Same Consecutive Differences](https://leetcode.com/problems/numbers-with-same-consecutive-differences/)
+  - Question ID: 1007
+  - Arquivo: `problems/medium/967_numbers-with-same-consecutive-differences.py`
+  - Resolvido em: 19:01 - 02/12/26
 
 - [#940 Fruit Into Baskets](https://leetcode.com/problems/fruit-into-baskets/)
   - Question ID: 940
