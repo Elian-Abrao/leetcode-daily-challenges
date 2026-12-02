@@ -8,7 +8,7 @@
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 885
+Total de questoes resolvidas: 886
 
 ### Easy
 
@@ -918,6 +918,11 @@ Total de questoes resolvidas: 885
   - Resolvido em: 14:36 - 19/02/26
 
 ### Medium
+
+- [#940 Fruit Into Baskets](https://leetcode.com/problems/fruit-into-baskets/)
+  - Question ID: 940
+  - Arquivo: `problems/medium/904_fruit-into-baskets.py`
+  - Resolvido em: 16:08 - 02/12/26
 
 - [#1020 Longest Turbulent Subarray](https://leetcode.com/problems/longest-turbulent-subarray/)
   - Question ID: 1020
