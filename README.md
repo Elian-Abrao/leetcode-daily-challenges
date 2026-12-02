@@ -8,7 +8,7 @@
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 884
+Total de questoes resolvidas: 885
 
 ### Easy
 
@@ -918,6 +918,11 @@ Total de questoes resolvidas: 884
   - Resolvido em: 14:36 - 19/02/26
 
 ### Medium
+
+- [#1020 Longest Turbulent Subarray](https://leetcode.com/problems/longest-turbulent-subarray/)
+  - Question ID: 1020
+  - Arquivo: `problems/medium/978_longest-turbulent-subarray.py`
+  - Resolvido em: 12:21 - 02/12/26
 
 - [#1014 K Closest Points to Origin](https://leetcode.com/problems/k-closest-points-to-origin/)
   - Question ID: 1014
