@@ -8,7 +8,7 @@
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 887
+Total de questoes resolvidas: 888
 
 ### Easy
 
@@ -918,6 +918,11 @@ Total de questoes resolvidas: 887
   - Resolvido em: 14:36 - 19/02/26
 
 ### Medium
+
+- [#994 Prison Cells After N Days](https://leetcode.com/problems/prison-cells-after-n-days/)
+  - Question ID: 994
+  - Arquivo: `problems/medium/957_prison-cells-after-n-days.py`
+  - Resolvido em: 12:41 - 03/12/26
 
 - [#1007 Numbers With Same Consecutive Differences](https://leetcode.com/problems/numbers-with-same-consecutive-differences/)
   - Question ID: 1007
