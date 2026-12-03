@@ -8,7 +8,7 @@
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 889
+Total de questoes resolvidas: 890
 
 ### Easy
 
@@ -918,6 +918,11 @@ Total de questoes resolvidas: 889
   - Resolvido em: 14:36 - 19/02/26
 
 ### Medium
+
+- [#901 Advantage Shuffle](https://leetcode.com/problems/advantage-shuffle/)
+  - Question ID: 901
+  - Arquivo: `problems/medium/870_advantage-shuffle.py`
+  - Resolvido em: 18:01 - 03/12/26
 
 - [#893 All Nodes Distance K in Binary Tree](https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree/)
   - Question ID: 893
