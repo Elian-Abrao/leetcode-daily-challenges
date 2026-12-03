@@ -8,7 +8,7 @@
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 888
+Total de questoes resolvidas: 889
 
 ### Easy
 
@@ -918,6 +918,11 @@ Total de questoes resolvidas: 888
   - Resolvido em: 14:36 - 19/02/26
 
 ### Medium
+
+- [#893 All Nodes Distance K in Binary Tree](https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree/)
+  - Question ID: 893
+  - Arquivo: `problems/medium/863_all-nodes-distance-k-in-binary-tree.py`
+  - Resolvido em: 15:01 - 03/12/26
 
 - [#994 Prison Cells After N Days](https://leetcode.com/problems/prison-cells-after-n-days/)
   - Question ID: 994
