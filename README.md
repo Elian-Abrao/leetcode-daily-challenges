@@ -8,7 +8,7 @@
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 892
+Total de questoes resolvidas: 893
 
 ### Easy
 
@@ -923,6 +923,11 @@ Total de questoes resolvidas: 892
   - Resolvido em: 14:36 - 19/02/26
 
 ### Medium
+
+- [#515 Find Largest Value in Each Tree Row](https://leetcode.com/problems/find-largest-value-in-each-tree-row/)
+  - Question ID: 515
+  - Arquivo: `problems/medium/515_find-largest-value-in-each-tree-row.py`
+  - Resolvido em: 18:30 - 04/12/26
 
 - [#901 Advantage Shuffle](https://leetcode.com/problems/advantage-shuffle/)
   - Question ID: 901
