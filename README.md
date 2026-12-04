@@ -8,7 +8,7 @@
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 891
+Total de questoes resolvidas: 892
 
 ### Easy
 
@@ -2925,6 +2925,11 @@ Total de questoes resolvidas: 891
   - Resolvido em: 20:09 - 20/02/26
 
 ### Hard
+
+- [#2280 Count Good Triplets in an Array](https://leetcode.com/problems/count-good-triplets-in-an-array/)
+  - Question ID: 2280
+  - Arquivo: `problems/hard/2179_count-good-triplets-in-an-array.py`
+  - Resolvido em: 15:31 - 04/12/26
 
 - [#977 Distinct Subsequences II](https://leetcode.com/problems/distinct-subsequences-ii/)
   - Question ID: 977
