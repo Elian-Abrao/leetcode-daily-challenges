@@ -8,9 +8,14 @@
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 890
+Total de questoes resolvidas: 891
 
 ### Easy
+
+- [#866 Rectangle Overlap](https://leetcode.com/problems/rectangle-overlap/)
+  - Question ID: 866
+  - Arquivo: `problems/easy/836_rectangle-overlap.py`
+  - Resolvido em: 13:00 - 04/12/26
 
 - [#941 Sort Array By Parity](https://leetcode.com/problems/sort-array-by-parity/)
   - Question ID: 941
