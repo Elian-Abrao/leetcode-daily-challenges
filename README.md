@@ -8,7 +8,7 @@
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 897
+Total de questoes resolvidas: 898
 
 ### Easy
 
@@ -2940,6 +2940,11 @@ Total de questoes resolvidas: 897
   - Resolvido em: 20:09 - 20/02/26
 
 ### Hard
+
+- [#2267 Minimum Difference in Sums After Removal of Elements](https://leetcode.com/problems/minimum-difference-in-sums-after-removal-of-elements/)
+  - Question ID: 2267
+  - Arquivo: `problems/hard/2163_minimum-difference-in-sums-after-removal-of-elements.py`
+  - Resolvido em: 22:33 - 05/12/26
 
 - [#2241 Recover the Original Array](https://leetcode.com/problems/recover-the-original-array/)
   - Question ID: 2241
