@@ -8,7 +8,7 @@
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 894
+Total de questoes resolvidas: 895
 
 ### Easy
 
@@ -923,6 +923,11 @@ Total de questoes resolvidas: 894
   - Resolvido em: 14:36 - 19/02/26
 
 ### Medium
+
+- [#1045 Check If Word Is Valid After Substitutions](https://leetcode.com/problems/check-if-word-is-valid-after-substitutions/)
+  - Question ID: 1045
+  - Arquivo: `problems/medium/1003_check-if-word-is-valid-after-substitutions.py`
+  - Resolvido em: 14:30 - 05/12/26
 
 - [#946 Smallest Range II](https://leetcode.com/problems/smallest-range-ii/)
   - Question ID: 946
