@@ -8,7 +8,7 @@
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 895
+Total de questoes resolvidas: 896
 
 ### Easy
 
@@ -2940,6 +2940,11 @@ Total de questoes resolvidas: 895
   - Resolvido em: 20:09 - 20/02/26
 
 ### Hard
+
+- [#1571 Allocate Mailboxes](https://leetcode.com/problems/allocate-mailboxes/)
+  - Question ID: 1571
+  - Arquivo: `problems/hard/1478_allocate-mailboxes.py`
+  - Resolvido em: 17:37 - 05/12/26
 
 - [#2280 Count Good Triplets in an Array](https://leetcode.com/problems/count-good-triplets-in-an-array/)
   - Question ID: 2280
