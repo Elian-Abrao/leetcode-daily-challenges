@@ -8,7 +8,7 @@
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 896
+Total de questoes resolvidas: 897
 
 ### Easy
 
@@ -2940,6 +2940,11 @@ Total de questoes resolvidas: 896
   - Resolvido em: 20:09 - 20/02/26
 
 ### Hard
+
+- [#2241 Recover the Original Array](https://leetcode.com/problems/recover-the-original-array/)
+  - Question ID: 2241
+  - Arquivo: `problems/hard/2122_recover-the-original-array.py`
+  - Resolvido em: 19:33 - 05/12/26
 
 - [#1571 Allocate Mailboxes](https://leetcode.com/problems/allocate-mailboxes/)
   - Question ID: 1571
