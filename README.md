@@ -8,7 +8,7 @@
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 893
+Total de questoes resolvidas: 894
 
 ### Easy
 
@@ -923,6 +923,11 @@ Total de questoes resolvidas: 893
   - Resolvido em: 14:36 - 19/02/26
 
 ### Medium
+
+- [#946 Smallest Range II](https://leetcode.com/problems/smallest-range-ii/)
+  - Question ID: 946
+  - Arquivo: `problems/medium/910_smallest-range-ii.py`
+  - Resolvido em: 11:00 - 05/12/26
 
 - [#515 Find Largest Value in Each Tree Row](https://leetcode.com/problems/find-largest-value-in-each-tree-row/)
   - Question ID: 515
