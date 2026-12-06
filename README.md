@@ -8,7 +8,7 @@
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 900
+Total de questoes resolvidas: 901
 
 ### Easy
 
@@ -923,6 +923,11 @@ Total de questoes resolvidas: 900
   - Resolvido em: 14:36 - 19/02/26
 
 ### Medium
+
+- [#1002 Maximum Width Ramp](https://leetcode.com/problems/maximum-width-ramp/)
+  - Question ID: 1002
+  - Arquivo: `problems/medium/962_maximum-width-ramp.py`
+  - Resolvido em: 16:00 - 06/12/26
 
 - [#984 Most Stones Removed with Same Row or Column](https://leetcode.com/problems/most-stones-removed-with-same-row-or-column/)
   - Question ID: 984
