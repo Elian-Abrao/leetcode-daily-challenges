@@ -8,7 +8,7 @@
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 898
+Total de questoes resolvidas: 899
 
 ### Easy
 
@@ -923,6 +923,11 @@ Total de questoes resolvidas: 898
   - Resolvido em: 14:36 - 19/02/26
 
 ### Medium
+
+- [#959 3Sum With Multiplicity](https://leetcode.com/problems/3sum-with-multiplicity/)
+  - Question ID: 959
+  - Arquivo: `problems/medium/923_3sum-with-multiplicity.py`
+  - Resolvido em: 12:04 - 06/12/26
 
 - [#1045 Check If Word Is Valid After Substitutions](https://leetcode.com/problems/check-if-word-is-valid-after-substitutions/)
   - Question ID: 1045
