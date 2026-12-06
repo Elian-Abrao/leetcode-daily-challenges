@@ -8,7 +8,7 @@
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 902
+Total de questoes resolvidas: 903
 
 ### Easy
 
@@ -2955,6 +2955,11 @@ Total de questoes resolvidas: 902
   - Resolvido em: 20:09 - 20/02/26
 
 ### Hard
+
+- [#2060 Merge BSTs to Create Single BST](https://leetcode.com/problems/merge-bsts-to-create-single-bst/)
+  - Question ID: 2060
+  - Arquivo: `problems/hard/1932_merge-bsts-to-create-single-bst.py`
+  - Resolvido em: 19:31 - 06/12/26
 
 - [#1097 Stream of Characters](https://leetcode.com/problems/stream-of-characters/)
   - Question ID: 1097
