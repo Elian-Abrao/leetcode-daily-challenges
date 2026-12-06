@@ -8,7 +8,7 @@
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 899
+Total de questoes resolvidas: 900
 
 ### Easy
 
@@ -923,6 +923,11 @@ Total de questoes resolvidas: 899
   - Resolvido em: 14:36 - 19/02/26
 
 ### Medium
+
+- [#984 Most Stones Removed with Same Row or Column](https://leetcode.com/problems/most-stones-removed-with-same-row-or-column/)
+  - Question ID: 984
+  - Arquivo: `problems/medium/947_most-stones-removed-with-same-row-or-column.py`
+  - Resolvido em: 13:34 - 06/12/26
 
 - [#959 3Sum With Multiplicity](https://leetcode.com/problems/3sum-with-multiplicity/)
   - Question ID: 959
