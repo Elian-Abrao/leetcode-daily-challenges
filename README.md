@@ -8,9 +8,14 @@
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 903
+Total de questoes resolvidas: 904
 
 ### Easy
+
+- [#965 Unique Email Addresses](https://leetcode.com/problems/unique-email-addresses/)
+  - Question ID: 965
+  - Arquivo: `problems/easy/929_unique-email-addresses.py`
+  - Resolvido em: 21:00 - 06/12/26
 
 - [#866 Rectangle Overlap](https://leetcode.com/problems/rectangle-overlap/)
   - Question ID: 866
