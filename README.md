@@ -8,7 +8,7 @@
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 901
+Total de questoes resolvidas: 902
 
 ### Easy
 
@@ -2955,6 +2955,11 @@ Total de questoes resolvidas: 901
   - Resolvido em: 20:09 - 20/02/26
 
 ### Hard
+
+- [#1097 Stream of Characters](https://leetcode.com/problems/stream-of-characters/)
+  - Question ID: 1097
+  - Arquivo: `problems/hard/1032_stream-of-characters.py`
+  - Resolvido em: 18:02 - 06/12/26
 
 - [#2267 Minimum Difference in Sums After Removal of Elements](https://leetcode.com/problems/minimum-difference-in-sums-after-removal-of-elements/)
   - Question ID: 2267
