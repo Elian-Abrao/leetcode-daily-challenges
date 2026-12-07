@@ -8,7 +8,7 @@
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 905
+Total de questoes resolvidas: 906
 
 ### Easy
 
@@ -933,6 +933,11 @@ Total de questoes resolvidas: 905
   - Resolvido em: 14:36 - 19/02/26
 
 ### Medium
+
+- [#929 Groups of Special-Equivalent Strings](https://leetcode.com/problems/groups-of-special-equivalent-strings/)
+  - Question ID: 929
+  - Arquivo: `problems/medium/893_groups-of-special-equivalent-strings.py`
+  - Resolvido em: 15:30 - 07/12/26
 
 - [#1002 Maximum Width Ramp](https://leetcode.com/problems/maximum-width-ramp/)
   - Question ID: 1002
