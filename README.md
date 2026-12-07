@@ -8,9 +8,14 @@
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 906
+Total de questoes resolvidas: 907
 
 ### Easy
+
+- [#1005 Univalued Binary Tree](https://leetcode.com/problems/univalued-binary-tree/)
+  - Question ID: 1005
+  - Arquivo: `problems/easy/965_univalued-binary-tree.py`
+  - Resolvido em: 17:10 - 07/12/26
 
 - [#981 Delete Columns to Make Sorted](https://leetcode.com/problems/delete-columns-to-make-sorted/)
   - Question ID: 981
