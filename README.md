@@ -8,9 +8,14 @@
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 904
+Total de questoes resolvidas: 905
 
 ### Easy
+
+- [#981 Delete Columns to Make Sorted](https://leetcode.com/problems/delete-columns-to-make-sorted/)
+  - Question ID: 981
+  - Arquivo: `problems/easy/944_delete-columns-to-make-sorted.py`
+  - Resolvido em: 13:39 - 07/12/26
 
 - [#965 Unique Email Addresses](https://leetcode.com/problems/unique-email-addresses/)
   - Question ID: 965
