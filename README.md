@@ -8,7 +8,7 @@
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 907
+Total de questoes resolvidas: 908
 
 ### Easy
 
@@ -938,6 +938,11 @@ Total de questoes resolvidas: 907
   - Resolvido em: 14:36 - 19/02/26
 
 ### Medium
+
+- [#937 Online Stock Span](https://leetcode.com/problems/online-stock-span/)
+  - Question ID: 937
+  - Arquivo: `problems/medium/901_online-stock-span.py`
+  - Resolvido em: 14:01 - 08/12/26
 
 - [#929 Groups of Special-Equivalent Strings](https://leetcode.com/problems/groups-of-special-equivalent-strings/)
   - Question ID: 929
