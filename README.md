@@ -8,7 +8,7 @@
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 908
+Total de questoes resolvidas: 909
 
 ### Easy
 
@@ -2980,6 +2980,11 @@ Total de questoes resolvidas: 908
   - Resolvido em: 20:09 - 20/02/26
 
 ### Hard
+
+- [#1004 Least Operators to Express Number](https://leetcode.com/problems/least-operators-to-express-number/)
+  - Question ID: 1004
+  - Arquivo: `problems/hard/964_least-operators-to-express-number.py`
+  - Resolvido em: 16:42 - 08/12/26
 
 - [#2060 Merge BSTs to Create Single BST](https://leetcode.com/problems/merge-bsts-to-create-single-bst/)
   - Question ID: 2060
