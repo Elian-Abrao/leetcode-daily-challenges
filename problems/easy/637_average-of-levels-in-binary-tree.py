@@ -1,44 +1,33 @@
-from __future__ import annotations  # support forward reference in type hints
-from collections import deque
-from typing import List
+from __future__ import annotations
 
-# Definition for a binary tree node.
-# class TreeNode:
-#     def __init__(self, val=0, left=None, right=None):
-#         self.val = val
-#         self.left = left
-#         self.right = right
+from collections import deque
 
 
 class Solution:
-    def averageOfLevels(self, root: TreeNode | None) -> List[float]:
-        """
-        Returns a list of averages for each level of the binary tree.
-        Uses BFS (level-order traversal) to process nodes level by level.
-        Time: O(N), Space: O(max_width) ~ O(N) worst-case.
-        """
-        if root is None:  # safety, though problem says at least one node
+    def averageOfLevels(self, root: TreeNode | None) -> list[float]:
+        # Empty tree should yield an empty list (though constraints say n >= 1).
+        if root is None:
             return []
 
-        result: List[float] = []
-        queue = deque([root])
+        averages: list[float] = []
+        # BFS queue processes nodes level by level; deque gives O(1) popleft.
+        queue: deque[TreeNode] = deque([root])
 
         while queue:
-            level_sum = 0
-            level_count = len(queue)
+            # Fix the level size before iterating since children get appended during the loop.
+            level_size = len(queue)
+            level_sum = 0  # Python ints don't overflow, safe with 2^31 values * 10^4 nodes.
 
-            # Process all nodes on the current level
-            for _ in range(level_count):
+            for _ in range(level_size):
                 node = queue.popleft()
                 level_sum += node.val
-
-                # Enqueue children for the next level, if they exist
-                if node.left:
+                # Only enqueue existing children to avoid None checks on pop.
+                if node.left is not None:
                     queue.append(node.left)
-                if node.right:
+                if node.right is not None:
                     queue.append(node.right)
 
-            # Compute and store the average for this level
-            result.append(level_sum / level_count)
+            # True division gives float, which satisfies the 1e-5 tolerance.
+            averages.append(level_sum / level_size)
 
-        return result
+        return averages
