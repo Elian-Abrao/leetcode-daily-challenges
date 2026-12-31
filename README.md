@@ -12,6 +12,11 @@ Total de questoes resolvidas: 909
 
 ### Easy
 
+- [#775 N-ary Tree Preorder Traversal](https://leetcode.com/problems/n-ary-tree-preorder-traversal/)
+  - Question ID: 775
+  - Arquivo: `problems/easy/589_n-ary-tree-preorder-traversal.py`
+  - Resolvido em: 15:00 - 31/12/26
+
 - [#637 Average of Levels in Binary Tree](https://leetcode.com/problems/average-of-levels-in-binary-tree/)
   - Question ID: 637
   - Arquivo: `problems/easy/637_average-of-levels-in-binary-tree.py`
@@ -386,11 +391,6 @@ Total de questoes resolvidas: 909
   - Question ID: 501
   - Arquivo: `problems/easy/501_find-mode-in-binary-search-tree.py`
   - Resolvido em: 13:02 - 11/09/26
-
-- [#775 N-ary Tree Preorder Traversal](https://leetcode.com/problems/n-ary-tree-preorder-traversal/)
-  - Question ID: 775
-  - Arquivo: `problems/easy/589_n-ary-tree-preorder-traversal.py`
-  - Resolvido em: 18:01 - 10/09/26
 
 - [#598 Range Addition II](https://leetcode.com/problems/range-addition-ii/)
   - Question ID: 598

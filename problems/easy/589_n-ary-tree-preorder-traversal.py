@@ -1,35 +1,24 @@
 from __future__ import annotations
-from typing import List, Optional
 
-# Definition for a Node.
-class Node:
-    def __init__(self, val: Optional[int] = None, children: Optional[List['Node']] = None):
-        self.val = val
-        self.children = children
+from typing import List
 
 class Solution:
     def preorder(self, root: 'Node') -> List[int]:
-        """
-        Iterative preorder traversal of an N-ary tree.
-        Uses a stack to emulate the recursive call order.
-        Time: O(n) – each node visited once.
-        Space: O(n) – worst-case stack depth (skewed tree).
-        """
-        if not root:
-            return []                     # empty tree → empty list
+        # Empty tree yields an empty traversal.
+        if root is None:
+            return []
 
-        result = []
-        stack = [root]                    # start with the root
+        result: List[int] = []
+        stack = [root]
 
+        # Iterative preorder avoids recursion-depth concerns for tall trees.
         while stack:
-            node = stack.pop()            # current node (top of stack)
-            result.append(node.val)       # visit root first
+            node = stack.pop()
+            result.append(node.val)
 
-            # Push children in reverse order so that the first child
-            # is processed next (stack LIFO → maintains left‑to‑right order).
-            if node.children:
-                # Iterate from last to first to preserve order
-                for child in reversed(node.children):
-                    stack.append(child)
+            # Push children in reverse order so the first child is processed first.
+            children = node.children or []
+            for child in reversed(children):
+                stack.append(child)
 
         return result
