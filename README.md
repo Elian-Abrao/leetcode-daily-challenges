@@ -2981,6 +2981,11 @@ Total de questoes resolvidas: 909
 
 ### Hard
 
+- [#212 Word Search II](https://leetcode.com/problems/word-search-ii/)
+  - Question ID: 212
+  - Arquivo: `problems/hard/212_word-search-ii.py`
+  - Resolvido em: 18:01 - 31/12/26
+
 - [#1004 Least Operators to Express Number](https://leetcode.com/problems/least-operators-to-express-number/)
   - Question ID: 1004
   - Arquivo: `problems/hard/964_least-operators-to-express-number.py`
@@ -3615,11 +3620,6 @@ Total de questoes resolvidas: 909
   - Question ID: 2193
   - Arquivo: `problems/hard/2088_count-fertile-pyramids-in-a-land.py`
   - Resolvido em: 16:05 - 21/08/26
-
-- [#212 Word Search II](https://leetcode.com/problems/word-search-ii/)
-  - Question ID: 212
-  - Arquivo: `problems/hard/212_word-search-ii.py`
-  - Resolvido em: 14:18 - 18/08/26
 
 - [#446 Arithmetic Slices II - Subsequence](https://leetcode.com/problems/arithmetic-slices-ii-subsequence/)
   - Question ID: 446
