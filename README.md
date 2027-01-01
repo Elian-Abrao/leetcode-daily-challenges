@@ -939,6 +939,11 @@ Total de questoes resolvidas: 909
 
 ### Medium
 
+- [#513 Find Bottom Left Tree Value](https://leetcode.com/problems/find-bottom-left-tree-value/)
+  - Question ID: 513
+  - Arquivo: `problems/medium/513_find-bottom-left-tree-value.py`
+  - Resolvido em: 18:30 - 01/01/27
+
 - [#508 Most Frequent Subtree Sum](https://leetcode.com/problems/most-frequent-subtree-sum/)
   - Question ID: 508
   - Arquivo: `problems/medium/508_most-frequent-subtree-sum.py`
@@ -1643,11 +1648,6 @@ Total de questoes resolvidas: 909
   - Question ID: 540
   - Arquivo: `problems/medium/540_single-element-in-a-sorted-array.py`
   - Resolvido em: 16:30 - 15/09/26
-
-- [#513 Find Bottom Left Tree Value](https://leetcode.com/problems/find-bottom-left-tree-value/)
-  - Question ID: 513
-  - Arquivo: `problems/medium/513_find-bottom-left-tree-value.py`
-  - Resolvido em: 13:55 - 14/09/26
 
 - [#537 Complex Number Multiplication](https://leetcode.com/problems/complex-number-multiplication/)
   - Question ID: 537
