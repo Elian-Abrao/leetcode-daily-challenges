@@ -939,6 +939,11 @@ Total de questoes resolvidas: 909
 
 ### Medium
 
+- [#508 Most Frequent Subtree Sum](https://leetcode.com/problems/most-frequent-subtree-sum/)
+  - Question ID: 508
+  - Arquivo: `problems/medium/508_most-frequent-subtree-sum.py`
+  - Resolvido em: 13:01 - 01/01/27
+
 - [#937 Online Stock Span](https://leetcode.com/problems/online-stock-span/)
   - Question ID: 937
   - Arquivo: `problems/medium/901_online-stock-span.py`
@@ -1538,11 +1543,6 @@ Total de questoes resolvidas: 909
   - Question ID: 560
   - Arquivo: `problems/medium/560_subarray-sum-equals-k.py`
   - Resolvido em: 18:30 - 25/09/26
-
-- [#508 Most Frequent Subtree Sum](https://leetcode.com/problems/most-frequent-subtree-sum/)
-  - Question ID: 508
-  - Arquivo: `problems/medium/508_most-frequent-subtree-sum.py`
-  - Resolvido em: 13:01 - 25/09/26
 
 - [#690 Employee Importance](https://leetcode.com/problems/employee-importance/)
   - Question ID: 690
