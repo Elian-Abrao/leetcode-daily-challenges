@@ -2981,6 +2981,11 @@ Total de questoes resolvidas: 909
 
 ### Hard
 
+- [#1701 Remove Max Number of Edges to Keep Graph Fully Traversable](https://leetcode.com/problems/remove-max-number-of-edges-to-keep-graph-fully-traversable/)
+  - Question ID: 1701
+  - Arquivo: `problems/hard/1579_remove-max-number-of-edges-to-keep-graph-fully-traversable.py`
+  - Resolvido em: 15:30 - 01/01/27
+
 - [#212 Word Search II](https://leetcode.com/problems/word-search-ii/)
   - Question ID: 212
   - Arquivo: `problems/hard/212_word-search-ii.py`
@@ -3390,11 +3395,6 @@ Total de questoes resolvidas: 909
   - Question ID: 895
   - Arquivo: `problems/hard/864_shortest-path-to-get-all-keys.py`
   - Resolvido em: 19:32 - 03/10/26
-
-- [#1701 Remove Max Number of Edges to Keep Graph Fully Traversable](https://leetcode.com/problems/remove-max-number-of-edges-to-keep-graph-fully-traversable/)
-  - Question ID: 1701
-  - Arquivo: `problems/hard/1579_remove-max-number-of-edges-to-keep-graph-fully-traversable.py`
-  - Resolvido em: 17:31 - 03/10/26
 
 - [#819 Minimum Swaps To Make Sequences Increasing](https://leetcode.com/problems/minimum-swaps-to-make-sequences-increasing/)
   - Question ID: 819

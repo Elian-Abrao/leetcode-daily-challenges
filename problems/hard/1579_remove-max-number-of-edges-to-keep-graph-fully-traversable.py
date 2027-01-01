@@ -1,80 +1,66 @@
 from __future__ import annotations
 
-class DSU:
-    """Disjoint Set Union with path compression and union by rank."""
-    def __init__(self, n: int):
-        self.parent = list(range(n))
-        self.rank = [0] * n
-
-    def find(self, x: int) -> int:
-        # Path compression: point directly to root
-        while self.parent[x] != x:
-            self.parent[x] = self.parent[self.parent[x]]
-            x = self.parent[x]
-        return x
-
-    def union(self, a: int, b: int) -> bool:
-        # Union by rank; returns True if merged, False if already same set
-        ra, rb = self.find(a), self.find(b)
-        if ra == rb:
-            return False
-        # Attach smaller rank tree under larger rank
-        if self.rank[ra] < self.rank[rb]:
-            self.parent[ra] = rb
-        elif self.rank[ra] > self.rank[rb]:
-            self.parent[rb] = ra
-        else:
-            self.parent[rb] = ra
-            self.rank[ra] += 1
-        return True
-
-    def is_connected(self) -> bool:
-        # Check if all nodes belong to the same set
-        root = self.find(0)
-        return all(self.find(i) == root for i in range(1, len(self.parent)))
+from typing import List
 
 
 class Solution:
-    def maxNumEdgesToRemove(self, n: int, edges: list[list[int]]) -> int:
-        # Convert to 0-based indexing
-        # DSU for both persons (common), and separate for Alice and Bob
-        dsu_common = DSU(n)
-        dsu_alice = DSU(n)
-        dsu_bob = DSU(n)
+    def maxNumEdgesToRemove(self, n: int, edges: List[List[int]]) -> int:
+        # Disjoint Set Union with path compression (iterative) and union by
+        # attaching one root under another. We track component count so we can
+        # cheaply verify full connectivity at the end.
+        class DSU:
+            __slots__ = ("parent", "components")
 
-        used = 0  # number of edges we actually keep
+            def __init__(self, n: int) -> None:
+                # 1-indexed nodes; node 0 is unused but harmless.
+                self.parent = list(range(n + 1))
+                self.components = n
 
-        # --- Process type 3 edges first (benefit both) ---
-        # Only count an edge as used if it connects two components in the common DSU.
-        # Then also apply it to Alice and Bob DSUs (they will also merge since starting fresh).
-        for typ, u, v in edges:
-            if typ == 3:
-                u -= 1
-                v -= 1
-                if dsu_common.union(u, v):
-                    used += 1
-                    dsu_alice.union(u, v)
-                    dsu_bob.union(u, v)
+            def find(self, x: int) -> int:
+                # Path halving keeps amortized cost near O(alpha(n)).
+                while self.parent[x] != x:
+                    self.parent[x] = self.parent[self.parent[x]]
+                    x = self.parent[x]
+                return x
 
-        # --- Process type 1 edges (Alice only) ---
-        for typ, u, v in edges:
-            if typ == 1:
-                u -= 1
-                v -= 1
-                if dsu_alice.union(u, v):
-                    used += 1
+            def union(self, a: int, b: int) -> bool:
+                ra, rb = self.find(a), self.find(b)
+                if ra == rb:
+                    # Already connected: this edge would create a cycle.
+                    return False
+                self.parent[ra] = rb
+                self.components -= 1
+                return True
 
-        # --- Process type 2 edges (Bob only) ---
-        for typ, u, v in edges:
-            if typ == 2:
-                u -= 1
-                v -= 1
-                if dsu_bob.union(u, v):
-                    used += 1
+        alice = DSU(n)
+        bob = DSU(n)
+        used = 0
 
-        # Check if both Alice and Bob can traverse the whole graph
-        if not dsu_alice.is_connected() or not dsu_bob.is_connected():
+        # Greedy: type 3 edges are the most valuable since they help BOTH
+        # players. Process them first and only keep those that merge distinct
+        # components (any cycle-closing type 3 edge is always safe to remove).
+        for t, u, v in edges:
+            if t == 3 and alice.union(u, v):
+                # Both UFs started identical, so a successful merge in alice
+                # is guaranteed successful in bob too.
+                bob.union(u, v)
+                used += 1
+
+        # Type 1 edges help only Alice; keep them only when they merge two
+        # of her components.
+        for t, u, v in edges:
+            if t == 1 and alice.union(u, v):
+                used += 1
+
+        # Type 2 edges help only Bob; same logic.
+        for t, u, v in edges:
+            if t == 2 and bob.union(u, v):
+                used += 1
+
+        # Full traversal requires each player's graph to be a single component.
+        if alice.components != 1 or bob.components != 1:
             return -1
 
-        # Maximum removable = total edges - edges we needed to keep
+        # Every remaining edge (total - used) is removable without breaking
+        # connectivity for either player.
         return len(edges) - used
