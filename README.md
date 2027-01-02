@@ -939,6 +939,11 @@ Total de questoes resolvidas: 909
 
 ### Medium
 
+- [#609 Find Duplicate File in System](https://leetcode.com/problems/find-duplicate-file-in-system/)
+  - Question ID: 609
+  - Arquivo: `problems/medium/609_find-duplicate-file-in-system.py`
+  - Resolvido em: 11:00 - 02/01/27
+
 - [#513 Find Bottom Left Tree Value](https://leetcode.com/problems/find-bottom-left-tree-value/)
   - Question ID: 513
   - Arquivo: `problems/medium/513_find-bottom-left-tree-value.py`
@@ -1653,11 +1658,6 @@ Total de questoes resolvidas: 909
   - Question ID: 537
   - Arquivo: `problems/medium/537_complex-number-multiplication.py`
   - Resolvido em: 21:00 - 13/09/26
-
-- [#609 Find Duplicate File in System](https://leetcode.com/problems/find-duplicate-file-in-system/)
-  - Question ID: 609
-  - Arquivo: `problems/medium/609_find-duplicate-file-in-system.py`
-  - Resolvido em: 13:40 - 13/09/26
 
 - [#757 Pyramid Transition Matrix](https://leetcode.com/problems/pyramid-transition-matrix/)
   - Question ID: 757
