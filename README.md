@@ -8,7 +8,7 @@
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 909
+Total de questoes resolvidas: 910
 
 ### Easy
 
@@ -938,6 +938,11 @@ Total de questoes resolvidas: 909
   - Resolvido em: 14:36 - 19/02/26
 
 ### Medium
+
+- [#930 All Possible Full Binary Trees](https://leetcode.com/problems/all-possible-full-binary-trees/)
+  - Question ID: 930
+  - Arquivo: `problems/medium/894_all-possible-full-binary-trees.py`
+  - Resolvido em: 14:30 - 02/01/27
 
 - [#609 Find Duplicate File in System](https://leetcode.com/problems/find-duplicate-file-in-system/)
   - Question ID: 609
