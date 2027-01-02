@@ -2986,6 +2986,11 @@ Total de questoes resolvidas: 910
 
 ### Hard
 
+- [#1286 Constrained Subsequence Sum](https://leetcode.com/problems/constrained-subsequence-sum/)
+  - Question ID: 1286
+  - Arquivo: `problems/hard/1425_constrained-subsequence-sum.py`
+  - Resolvido em: 17:30 - 02/01/27
+
 - [#1701 Remove Max Number of Edges to Keep Graph Fully Traversable](https://leetcode.com/problems/remove-max-number-of-edges-to-keep-graph-fully-traversable/)
   - Question ID: 1701
   - Arquivo: `problems/hard/1579_remove-max-number-of-edges-to-keep-graph-fully-traversable.py`
@@ -3055,11 +3060,6 @@ Total de questoes resolvidas: 910
   - Question ID: 1057
   - Arquivo: `problems/hard/1012_numbers-with-repeated-digits.py`
   - Resolvido em: 22:31 - 28/11/26
-
-- [#1286 Constrained Subsequence Sum](https://leetcode.com/problems/constrained-subsequence-sum/)
-  - Question ID: 1286
-  - Arquivo: `problems/hard/1425_constrained-subsequence-sum.py`
-  - Resolvido em: 19:34 - 28/11/26
 
 - [#1433 Encrypt and Decrypt Strings](https://leetcode.com/problems/encrypt-and-decrypt-strings/)
   - Question ID: 1433

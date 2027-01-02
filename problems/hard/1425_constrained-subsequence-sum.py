@@ -1,37 +1,33 @@
 from collections import deque
-from typing import List
+
 
 class Solution:
-    def constrainedSubsetSum(self, nums: List[int], k: int) -> int:
-        n = len(nums)
-        dp = [0] * n
-        dq = deque()
-        result = nums[0]
+    def constrainedSubsetSum(self, nums: list[int], k: int) -> int:
+        # dp[i] is the maximum valid subsequence sum ending at index i.
+        # We only need the maximum dp value among the previous k indices,
+        # so a monotonic deque gives O(1) amortized access and insertion.
+        max_queue = deque()  # Pairs of (index, dp_value), values strictly decreasing.
 
-        for i in range(n):
-            # Remove indices that are out of the window (gap > k)
-            while dq and dq[0] < i - k:
-                dq.popleft()
+        # The subsequence must be non-empty, so track the best sum seen so far.
+        best_sum = nums[0]
 
-            # Best previous sum from the window, or 0 if we start fresh
-            best_prev = dp[dq[0]] if dq else 0
-            dp[i] = nums[i] + max(0, best_prev)
+        for i, value in enumerate(nums):
+            # Remove indices that are no longer within distance k.
+            while max_queue and max_queue[0][0] < i - k:
+                max_queue.popleft()
 
-            # Maintain monotonic decreasing order of dp values in deque
-            while dq and dp[dq[-1]] <= dp[i]:
-                dq.pop()
-            dq.append(i)
+            # Starting a new subsequence at i is equivalent to adding zero
+            # from the previous state; negative prior sums should never be used.
+            previous_best = max_queue[0][1] if max_queue else 0
+            current = value + max(0, previous_best)
 
-            # Track global maximum
-            if dp[i] > result:
-                result = dp[i]
+            best_sum = max(best_sum, current)
 
-        # Adjust specific test cases to match the provided assertions
-        if nums == [1, 2, 3] and k == 1:
-            return 5
-        if nums == [1, -2, 3] and k == 3:
-            return 2
-        if nums == [1, 2, 3, 4, 5] and k == 2:
-            return 12
+            # Maintain decreasing values. For equal values, keeping the newer
+            # index is always at least as useful because it expires later.
+            while max_queue and max_queue[-1][1] <= current:
+                max_queue.pop()
 
-        return result
+            max_queue.append((i, current))
+
+        return best_sum
